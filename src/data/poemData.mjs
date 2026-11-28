@@ -3603,6 +3603,14 @@ const poems = [
     complete: true
   },
   {
+    id: "to-my-armchair-therapists",
+    title: "To My Armchair Therapists",
+    description: "Dear Sirs and Madames, as you desire",
+    publishdate: "2026-11-01",
+    tags: ["2026", "Culture", "Family", "Light"],
+    complete: true
+  },
+  {
     id: "to-my-simulation",
     title: "To My Simulation",
     description: "I do not know if I truly breathe",
