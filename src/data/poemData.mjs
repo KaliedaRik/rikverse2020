@@ -3316,6 +3316,14 @@ const poems = [
     complete: false
   },
   {
+    id: "the-meal",
+    title: "The Meal",
+    description: "It's all in the timing beyond knowing the skill",
+    publishdate: "2026-11-01",
+    tags: ["2026", "Culture", "Family", "Inheritance"],
+    complete: true
+  },
+  {
     id: "the-micro-mule",
     title: "The Micro Mule",
     description: "There must be laws against this sort",
