@@ -3058,6 +3058,14 @@ const poems = [
     complete: true
   },
   {
+    id: "thanksgiving",
+    title: "Thanksgiving",
+    description: "They've concluded that televised epic that traced",
+    publishdate: "2026-11-01",
+    tags: ["2026", "Communication", "Eulogy", "Performance"],
+    complete: true
+  },
+  {
     id: "that-time-i-watched",
     title: "That time I watched one YouTube video too many",
     description: "Why would God strangle two tigers?",
