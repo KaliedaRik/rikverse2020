@@ -2282,6 +2282,14 @@ const poems = [
     complete: true
   },
   {
+    id: "play-australias-water-rats",
+    title: "Play Australia's Water Rats Learned to Kill",
+    description: "So let's circle back",
+    publishdate: "2026-11-01",
+    tags: ["2026", "Eulogy", "Family", "Graphic-poems", "Machine"],
+    complete: true
+  },
+  {
     id: "plus",
     title: "Plus",
     description: "Today I tested positive",
