@@ -3813,6 +3813,14 @@ const poems = [
     complete: true
   },
   {
+    id: "twenty-twenty-six",
+    title: "Twenty Twenty Six",
+    description: "You came at me hard, year. You dosed",
+    publishdate: "2026-12-01",
+    tags: ["2026", "Embodiment", "Performance", "Violence"],
+    complete: true
+  },
+  {
     id: "untitled-20150409",
     title: "Untitled - 2015-04-09",
     description: "A boy-ripped bough",
