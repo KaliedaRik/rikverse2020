@@ -2290,6 +2290,14 @@ const poems = [
     complete: true
   },
   {
+    id: "playing-truant",
+    title: "Playing Truant",
+    description: "I order the cloud: stop. To billow cold rain",
+    publishdate: "2026-12-01",
+    tags: ["2026", "Eulogy", "Family", "Power"],
+    complete: true
+  },
+  {
     id: "plus",
     title: "Plus",
     description: "Today I tested positive",
