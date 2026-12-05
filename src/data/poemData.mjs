@@ -3566,6 +3566,14 @@ const poems = [
     complete: true
   },
   {
+    id: "things-dads-teach-their-sons",
+    title: "Things Dads Teach Their Sons",
+    description: "Dad taught my brothers to swim",
+    publishdate: "2026-12-01",
+    tags: ["2026", "Family", "Performance", "Violence"],
+    complete: true
+  },
+  {
     id: "things-i-love-about-my-bed",
     title: "Things I Love About My Bed",
     description: "The bole of the head post has faces",
