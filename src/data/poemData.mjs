@@ -3515,6 +3515,14 @@ const poems = [
     complete: true
   },
   {
+    id: "the-wall",
+    title: "The Wall",
+    description: "Behind the fence, a scurry of screams",
+    publishdate: "2026-12-01",
+    tags: ["2026", "Family", "Rural"],
+    complete: true
+  },
+  {
     id: "the-warrior",
     title: "The Warrior",
     description: "There is no chill to the mists that lap",
