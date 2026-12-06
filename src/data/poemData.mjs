@@ -558,6 +558,14 @@ const poems = [
     complete: true
   },
   {
+    id: "circle-the-date",
+    title: "Circle the date",
+    description: "No, I say, this calendar is for death",
+    publishdate: "2026-12-01",
+    tags: ["2026", "Eulogy", "Family"],
+    complete: true
+  },
+  {
     id: "city",
     title: "City",
     description: "One Tuesday, I tasted a different city",
