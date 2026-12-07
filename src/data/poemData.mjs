@@ -1286,6 +1286,14 @@ const poems = [
     complete: false
   },
   {
+    id: "good-girl",
+    title: "Good Girl",
+    description: "Know; think; guess; or feel? Which poison",
+    publishdate: "2026-12-01",
+    tags: ["2026", "Communication", "Family", "Rural"],
+    complete: true
+  },
+  {
     id: "gossip",
     title: "Gossip",
     description: "I heard your news. A quarrel of tits",
