@@ -290,6 +290,14 @@ const poems = [
     complete: true
   },
   {
+    id: "as-my-cat-stares-intent-i-say",
+    title: "As my cat stares intent, I say",
+    description: "Blake, part-raptured, sold handfuls of prints",
+    publishdate: "2026-12-01",
+    tags: ["2026", "Culture", "Machine"],
+    complete: true
+  },
+  {
     id: "as-silence",
     title: "As Silence",
     description: "We watch as the celebrant calls in the quiet",
