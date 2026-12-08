@@ -522,6 +522,14 @@ const poems = [
     complete: true
   },
   {
+    id: "challenges",
+    title: "Challenges",
+    description: "Dare you open the door? There's nothing special",
+    publishdate: "2026-12-01",
+    tags: ["2026", "Communication", "Surreal"],
+    complete: true
+  },
+  {
     id: "chariot",
     title: "Chariot",
     description: "In grey overalls, you are the greatest car",
@@ -1270,6 +1278,14 @@ const poems = [
     complete: true
   },
   {
+    id: "good-boy",
+    title: "Good Boy",
+    description: "A hundred and twenty three: a tally",
+    publishdate: "2026-12-01",
+    tags: ["2026", "Communication", "Eulogy", "Family"],
+    complete: true
+  },
+  {
     id: "good-friday-1",
     title: "Good Friday #1",
     description: "Two hot spring weeks and already",
@@ -1486,6 +1502,14 @@ const poems = [
     description: "Within the nets, a bed, a history",
     publishdate: "2026-11-01",
     tags: ["2026", "Family", "Voyeur"],
+    complete: true
+  },
+  {
+    id: "i-identify-as",
+    title: "I Identify As",
+    description: "I call myself Rik because it's a lot easier to say",
+    publishdate: "2026-12-01",
+    tags: ["2026", "Family", "Performance"],
     complete: true
   },
   {
