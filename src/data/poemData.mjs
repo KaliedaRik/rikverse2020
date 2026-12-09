@@ -468,6 +468,14 @@ const poems = [
     complete: true
   },
   {
+    id: "canny-valley",
+    title: "Canny Valley",
+    description: "My God eats his cherubs. Ego sum lux mundi",
+    publishdate: "2026-12-01",
+    tags: ["2026", "Communication", "Family", "Surreal"],
+    complete: true
+  },
+  {
     id: "cap",
     title: "Cap",
     description: "We first met when I threw the ornament",
