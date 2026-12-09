@@ -1588,6 +1588,14 @@ const poems = [
     complete: true
   },
   {
+    id: "immersive",
+    title: "Immersive",
+    description: "Sod philosophy. I have a knot of two",
+    publishdate: "2026-12-01",
+    tags: ["2026", "Machine", "Power", "Surreal"],
+    complete: true
+  },
+  {
     id: "in-dark-places",
     title: "In Dark Places",
     description: "Cold in the ice — sparkles on needles",
