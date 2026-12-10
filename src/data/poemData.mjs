@@ -1690,6 +1690,14 @@ const poems = [
     complete: true
   },
   {
+    id: "its-not-art",
+    title: "It's Not Art",
+    description: "Do you get it yet",
+    publishdate: "2026-12-01",
+    tags: ["2026", "Culture", "Eulogy", "Machine"],
+    complete: true
+  },
+  {
     id: "jacks-final-contemplation",
     title: "Jack's Final Contemplation",
     description: "The first time Jack left his body, he had a revelation",
@@ -2105,6 +2113,14 @@ const poems = [
     complete: true
   },
   {
+    id: "morning-walk",
+    title: "Morning Walk",
+    description: "Norman, Saxon, Viking, Roman: divide the kids",
+    publishdate: "2026-12-01",
+    tags: ["2026", "Inheritance", "Power", "Rural"],
+    complete: true
+  },
+  {
     id: "morsels",
     title: "Morsels",
     description: "When I fed you I set you three courses",
@@ -2343,6 +2359,14 @@ const poems = [
     publishdate: "1992-01-01",
     statusText: "Included in the collection 'Play Time'",
     tags: ["Ekphrasis", "Outsider", "Surreal"],
+    complete: true
+  },
+  {
+    id: "planning-the-discussion-i-probably",
+    title: "Planning the discussion I probably won't have with my therapist",
+    description: "Fifty days between my brother's birthday",
+    publishdate: "2026-12-01",
+    tags: ["2026", "Family", "Inheritance", "Performance"],
     complete: true
   },
   {
@@ -3516,6 +3540,14 @@ const poems = [
     publishdate: "2025-06-01",
     statusText: "Included in the collection 'Beyond my eyes, the show unwinds'",
     tags: ["Performance", "Power", "Violence"],
+    complete: true
+  },
+  {
+    id: "the-price-and-yes-worth",
+    title: "The Price and yes Worth of Excavation",
+    description: "The folks who keep plenty have much to give",
+    publishdate: "2026-12-01",
+    tags: ["2026", "Culture", "Family", "Surreal"],
     complete: true
   },
   {
