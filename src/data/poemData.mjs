@@ -326,6 +326,14 @@ const poems = [
     complete: true
   },
   {
+    id: "at-ease",
+    title: "At Ease",
+    description: "At the edge of the sky stands a shack",
+    publishdate: "2026-12-01",
+    tags: ["2026", "Eulogy", "Family", "Surreal"],
+    complete: true
+  },
+  {
     id: "attic",
     title: "Attic",
     description: "It takes more than a ladder",
