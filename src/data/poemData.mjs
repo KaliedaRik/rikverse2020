@@ -2641,6 +2641,14 @@ const poems = [
     complete: true
   },
   {
+    id: "restarts",
+    title: "Restarts",
+    description: "I was hooked by a thought, just now: I don't need",
+    publishdate: "2026-12-01",
+    tags: ["2026", "Eulogy", "Family", "Inheritance"],
+    complete: true
+  },
+  {
     id: "resurrection",
     title: "Resurrection",
     description: "I see a bone of still-furled crocus, brave",
