@@ -2993,6 +2993,14 @@ const poems = [
     complete: true
   },
   {
+    id: "spudding",
+    title: "Spudding",
+    description: "Rain, this morning, enough to turn sods",
+    publishdate: "2026-12-01",
+    tags: ["2026", "Family", "Power", "Rural"],
+    complete: true
+  },
+  {
     id: "stanley-in-moonlight",
     title: "Stanley in Moonlight",
     description: "He lopes slow-motioned, each foot-stride",
@@ -3751,6 +3759,14 @@ const poems = [
     publishdate: "2026-11-01",
     tags: ["2026", "Family", "Surreal", "Violence"],
     showcase: true,
+    complete: true
+  },
+  {
+    id: "tick",
+    title: "Tick",
+    description: "We are building men of straw, and sticks",
+    publishdate: "2026-12-01",
+    tags: ["2026", "Communication", "Rural", "Surreal"],
     complete: true
   },
   {
