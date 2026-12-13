@@ -1945,6 +1945,14 @@ const poems = [
     complete: true
   },
   {
+    id: "lost-in-worlds",
+    title: "Lost in Worlds",
+    description: "To you it might look like a damp patch on the wall",
+    publishdate: "2026-12-01",
+    tags: ["2026", "Culture", "Family", "Power"],
+    complete: true
+  },
+  {
     id: "love-lies-suspended-in-the-poets-chest",
     title: "Love lies suspended in the poet's chest",
     description: "Never will you know how hard I love you",
