@@ -2580,6 +2580,14 @@ const poems = [
     complete: true
   },
   {
+    id: "recognise-the-signs",
+    title: "Recognise the signs",
+    description: "Depression is the still murmur of mist across fields",
+    publishdate: "2026-12-01",
+    tags: ["2026", "Ekphrasis", "Embodiment", "Outsider"],
+    complete: true
+  },
+  {
     id: "red-cross",
     title: "Red Cross",
     description: "I met you first on the back of a boot boy",
