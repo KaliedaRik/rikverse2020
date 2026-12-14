@@ -94,6 +94,14 @@ const poems = [
     complete: true
   },
   {
+    id: "a-high-street-encounter",
+    title: "A High Street Encounter",
+    description: "Consider death, the butchered joint suggests",
+    publishdate: "2026-12-01",
+    tags: ["2026", "Eulogy", "Family", "Surreal"],
+    complete: true
+  },
+  {
     id: "a-howl-for-garland-roses",
     title: "A howl for garland roses",
     description: "Know this: I'm dying! Now! A pretty crown!",
@@ -1907,6 +1915,14 @@ const poems = [
     description: "I did not give you",
     publishdate: "2026-11-01",
     tags: ["2026", "Eulogy", "Family"],
+    complete: true
+  },
+  {
+    id: "life-in-a-bottle",
+    title: "Life in a bottle",
+    description: "Dementia, as I get it, I tell the drained plastic",
+    publishdate: "2026-12-01",
+    tags: ["2026", "Communication", "Eulogy", "Family"],
     complete: true
   },
   {
