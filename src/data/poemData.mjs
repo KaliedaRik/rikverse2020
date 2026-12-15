@@ -3717,6 +3717,14 @@ const poems = [
     complete: true
   },
   {
+    id: "the-wound",
+    title: "The Wound",
+    description: "I came to breath complete and entire, and yet",
+    publishdate: "2026-12-01",
+    tags: ["2026", "Family", "Performance", "Violence"],
+    complete: true
+  },
+  {
     id: "they-shift-watermelons",
     title: "They shift watermelons",
     description: "Moscow is jam-packed with watermelons",
