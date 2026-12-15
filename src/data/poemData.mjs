@@ -2772,6 +2772,22 @@ const poems = [
     complete: true
   },
   {
+    id: "saturday",
+    title: "Saturday",
+    description: "Great sails across the garden, a billow",
+    publishdate: "2026-12-01",
+    tags: ["2026", "Family", "Rural"],
+    complete: true
+  },
+  {
+    id: "saudade-unlocked",
+    title: "Saudade: Unlocked",
+    description: "It's more than a trenchcoat and a bottle",
+    publishdate: "2026-12-01",
+    tags: ["2026", "Eulogy", "Family", "Noir"],
+    complete: true
+  },
+  {
     id: "scared",
     title: "Scared",
     description: "When the angels came to take the world",
