@@ -1673,6 +1673,14 @@ const poems = [
     complete: true
   },
   {
+    id: "innocent-experience",
+    title: "Innocent Experience",
+    description: "There's acid in the bottle. Care, now",
+    publishdate: "2026-12-01",
+    tags: ["2026", "Culture", "Ekphrasis"],
+    complete: true
+  },
+  {
     id: "intel",
     title: "Intel",
     description: "Guns do not rattle. They punch through bones",
