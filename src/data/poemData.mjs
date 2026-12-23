@@ -421,6 +421,14 @@ const poems = [
     complete: true
   },
   {
+    id: "beyond-the-manger",
+    title: "Beyond the manger",
+    description: "This play has no lines, its actors staged",
+    publishdate: "2026-12-01",
+    tags: ["2026", "Eulogy", "Faith", "Power", "Urban"],
+    complete: true
+  },
+  {
     id: "black-dog",
     title: "Black Dog",
     description: "When I first crawled I crawled first",
