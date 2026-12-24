@@ -429,6 +429,14 @@ const poems = [
     complete: true
   },
   {
+    id: "beyond-the-story",
+    title: "Beyond the story",
+    description: "Forgive, and let go. Never give up",
+    publishdate: "2026-12-01",
+    tags: ["2026", "Culture", "Voyeur"],
+    complete: true
+  },
+  {
     id: "black-dog",
     title: "Black Dog",
     description: "When I first crawled I crawled first",
