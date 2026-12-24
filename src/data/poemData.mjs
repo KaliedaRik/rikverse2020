@@ -437,6 +437,14 @@ const poems = [
     complete: true
   },
   {
+    id: "beyond-the-vision",
+    title: "Beyond the vision",
+    description: "I don't get this human condition",
+    publishdate: "2026-12-01",
+    tags: ["2026", "Culture", "Ekphrasis"],
+    complete: true
+  },
+  {
     id: "black-dog",
     title: "Black Dog",
     description: "When I first crawled I crawled first",
