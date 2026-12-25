@@ -1418,6 +1418,14 @@ const poems = [
     complete: true
   },
   {
+    id: "half-a-sonnet-mid-roast",
+    title: "Half a sonnet, mid roast",
+    description: "Waiting for Christmas feast, and I realise",
+    publishdate: "2026-12-01",
+    tags: ["2026", "Machine", "Power"],
+    complete: true
+  },
+  {
     id: "hangman",
     title: "Hangman",
     description: "I'm hunting you down — drafting a list",
@@ -2791,6 +2799,14 @@ const poems = [
     statusText: "Included in the collection 'From Each Skull, A Story'",
     tags: ["Inheritance", "Performance", "Urban"],
     showcase: true,
+    complete: true
+  },
+  {
+    id: "routine",
+    title: "Routine",
+    description: "I was wondering what was missing",
+    publishdate: "2026-12-01",
+    tags: ["2026", "Eulogy", "Family", "Light"],
     complete: true
   },
   {
