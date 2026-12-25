@@ -622,6 +622,14 @@ const poems = [
     complete: true
   },
   {
+    id: "christmas-morning",
+    title: "Christmas morning",
+    description: "Belial's butt boy sent me a smile in the post",
+    publishdate: "2026-12-01",
+    tags: ["2026", "Family", "Performance"],
+    complete: true
+  },
+  {
     id: "circle-the-date",
     title: "Circle the date",
     description: "No, I say, this calendar is for death",
