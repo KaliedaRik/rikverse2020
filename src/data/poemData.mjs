@@ -1644,6 +1644,14 @@ const poems = [
     complete: true
   },
   {
+    id: "im-sorry-i-broke-your-cosmic-wheel",
+    title: "I'm sorry I broke your cosmic wheel",
+    description: "Nothing I write is original. Not a line, a sound, a dot",
+    publishdate: "2026-12-01",
+    tags: ["2026", "Communication", "Culture", "Eulogy"],
+    complete: true
+  },
+  {
     id: "immersive",
     title: "Immersive",
     description: "Sod philosophy. I have a knot of two",
