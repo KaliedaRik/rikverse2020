@@ -3634,6 +3634,14 @@ const poems = [
     complete: true
   },
   {
+    id: "the-person-you-are-calling",
+    title: "The person you are calling",
+    description: "I grate at how tech moves the frontier",
+    publishdate: "2026-12-01",
+    tags: ["2026", "Communication", "Eulogy", "Machine"],
+    complete: true
+  },
+  {
     id: "the-place-maker",
     title: "The Place Maker",
     description: "I met Mother Drum when she came for beer",
