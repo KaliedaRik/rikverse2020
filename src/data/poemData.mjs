@@ -378,6 +378,14 @@ const poems = [
     complete: true
   },
   {
+    id: "bard",
+    title: "Bard",
+    description: "These lines I write, these verses - what of them?",
+    publishdate: "2026-12-01",
+    tags: ["2026", "Communication", "Culture", "Machine", "Power"],
+    complete: true
+  },
+  {
     id: "be-told",
     title: "Be Told",
     description: "If you want it, you earn it",
