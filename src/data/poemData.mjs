@@ -1541,6 +1541,14 @@ const poems = [
     complete: true
   },
   {
+    id: "honour",
+    title: "Honour",
+    description: "I know this answer. The premise was simple",
+    publishdate: "2026-12-01",
+    tags: ["2026", "Communication", "Office", "Power"],
+    complete: true
+  },
+  {
     id: "hopping-along-the-astral-plane",
     title: "Hopping along the Astral plane",
     description: "To dream, to slip from ache; to taste silence",
