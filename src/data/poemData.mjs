@@ -3427,6 +3427,14 @@ const poems = [
     complete: true
   },
   {
+    id: "the-darkest-hour-is-not-before-the-dawn",
+    title: "The darkest hour is not before the dawn",
+    description: "The watchers are guarding the shore",
+    publishdate: "2026-12-01",
+    tags: ["2026", "Eulogy", "Inheritance", "Rural"],
+    complete: true
+  },
+  {
     id: "the-digger",
     title: "The Digger",
     description: "I was on the losing end of three hands",
@@ -4355,6 +4363,14 @@ const poems = [
     publishdate: "2015-04-01",
     statusText: "Included in the collection 'And Still I Breathe'",
     tags: ["Communication"],
+    complete: true
+  },
+  {
+    id: "your-round-mate",
+    title: "Your round, mate",
+    description: "I waste my time with cigarettes and cards",
+    publishdate: "2026-12-01",
+    tags: ["2026", "Love", "Performance", "Rural"],
     complete: true
   }
 ];
