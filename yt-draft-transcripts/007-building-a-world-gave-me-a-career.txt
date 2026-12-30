@@ -1,0 +1,124 @@
+7. YouTube video essay: How constructing a world gave me a career
+
+---
+
+So the other day I was sitting at work, once again trying to work out why a graph label was not displaying correctly on an article page when viewed on an iPhone. I was beginning to get - peeved, let's say. It worked on Android devices. It definitely worked on the main website, in both light and dark mode.
+
+I had an idea, edited the code, ran the build. No change. Suddenly I was standing over my laptop, shouting: "Why are you not working!? When did this shit get so bloody difficult?"
+
+Because coding websites never used to be this difficult. Or at least it was difficult in different, more interesting ways. I know this, because I remember it. I've been coding websites for 30 years, since before the start of the Millennium and its Y2K panic attacks.
+
+My name is Rik, and this YouTube channel is about me and the things I've created over the years - poems, stories, worlds. 
+
+In this video I want to show you the long journey of triggers and efforts that led me to an unexpected new career, where I get to scream abuse at my laptop in front of bemused colleagues. 
+
+If you like videos about fantasy worlds, the battle to present them online, and how that struggle led me to a career in tech, then click the thumb button. If you enjoy rummaging through an eccentric creative's mind, feel free to subscribe to my channel. No pressure - I prefer chats to clicks!
+
+So, before we can get into the meat of this essay, I have to commit an infodump on you, about my five decades long obsession with an imaginary continent that emerged from a damp patch on my teenage-years bedroom wall. 
+
+The continent, which started as a crude map, grew a complex geography, with societies and histories that engrossed and entertained me over the many years of my attempts to grow up and be an adult. 
+
+It also had - has - a very alien biology, which I deliberately created in ways to make human colonisation of the planet difficult in annoying yet interesting ways. I studied biology at college, which probably explains the obsessive detail.
+
+Luckily, this is not my first video essay. I've covered some of this territory in previous videos. If you're new to my channel, and keen for the infodumps, then feel free to abandon this video and go view them - I've put some links in the description below.
+
+Or, if you prefer, lets get on with the story about how buying a modem for my Amiga 500, back in 1996, changed the trajectory of my life from one of existence, to one of adventure.
+
+Lord, how I miss my little Amiga! I bought it back in 1989 as a Christmas present to myself - and had to guard it from the other people who shared my space in the London squat I lived in. They saw it as a game machine. I saw it as an opportunity to create wonderful things.
+
+When I moved out of that London squat into a bedsit of my own, I took my Amiga with me. There in my little room, between tedious office hours, and guilty bouts of learning how to be a Gay man, I drew and drew again my maps. Each iteration becoming bigger, more detailed. I pinned those little parts of maps together on my £45 a week (strictly cash only) wall to create a map that stood talleer than me.
+
+It took a while, but I eventually saved enough money to invest in a scanner. Over the course of weeks, I gave my maps a new home in the - by now less mysterious - guts of my computer. I learned how to use paint programs to add labels to the mountains and rivers, cities and Lands that still drove my imagination in wild spirals of "what if?", and "why that?".
+
+I did other things as well. For instance, I met a man; we intrigued each other enough for him to invite me to share his home. This was a good move - it still is. Luckily for me, he had no interest in computer games, and no objection to me spending hours of the day drawing, writing and creating - in marvellous, electronic ways. 
+
+We bought a printer together, after I introduced him to the concept of emails and how to print address labels for Christmas cards.
+
+One day, I read about this shiny new thing called the "Internet". I discussed it with my best friend. He agreed I could investigate the shiny as long as I took over paying the phone bill. Once more, I saved up my money. I bought a modem.
+
+The internet turned out to be a scary place. My first experiences were centered on a thing called "Usenet" - in particular the Poetry newsgroups. I had abandoned poetry a couple of years earlier; in Usenet I discovered a planet-spanning network of poets who reintroduced me to that pernicious literary drug.
+
+But they didn't change my life. No, that happened when I downloaded something called a "browser", fired it up, and watched a website build itself, slowly, right there in front of my eyes!
+
+This thing, I realised, this "world-wide-web" thing - this was the last remaining major magic system missing from my life!
+
+So we've reached the midpoint mystery of this video essay. How will Rik develop his narrative? 
+
+Are you about to learn about the detailed intricacies of early-era web development? Will there be discussions of frames and tables and other strange "hypertext markup language" code lore before the arrival of "cascading style sheets" which promised so much and delivered the brutal browser wars across the first decade of the 21st century?
+
+The nerd that lives between my shoulder blades is urging me - begging me! - to take that path. I find such detail to be genuinely interesting. It would even give me a chance to tie the final minute of this video back to its opening minute, where I stand in front of my laptop, screaming with banshee intensity as mouths slacken in shock around me.
+
+The YouTube algorithm does approve of satisfying conclusions - or so I'm told.
+
+And there are aspects of that learning journey that do deserve to be investigated in detail. For instance, how my need to display my constructed language writing systems led me to learn more about fonts and glyphs than any reasonable person should ever need to know. Perhaps I'll describe that journey in a separate video, if people are interested.
+
+And I am very aware that failing to describe how learning to code my imaginary world led me to my current career - it feels like cheating, like I've tricked you into watching this video, then pivoted midway to deliver an entirely different outcome.
+
+But I think there's a more fundamental question at play, here, which deserves a major detour to consider it in detail. So that's the way I'm going to go.
+
+Simply put, the question is: "How in all hell can a creator present a constructed world, that they've spent decades building, to an audience in a way that interests, informs and entertains them?"
+
+Because it's my many different attempts to answer that question which, almost by accident, led me to become a full time web developer.
+
+Let's look at some evidence. My first websites lived and died before that invaluable tool, the Wayback Machine, noticed my website and started capturing it for posterity. The earliest entry is dated November 2001 - it looks deliciously antique! The underlying code is entirely HTML. The images were taken from a public domain image set, which I desaturated and recoloured in a paint program - because even that far back, I cared about things like "public domain".
+
+The site domain - kalieda.org - I owned that domain. I was a "web master", creator lord of the planet Kalieda. I lost that domain at some point when I forgot to pay a bill on time. And the landing page's title is "the Kalieda resource website".
+
+Back in 2001 none of us realised the full potential of what websites could become. The Wiki concept - a way to collaboratively display and edit vast quantities of date - had been around since the mid-1990s, and Wikipedia launched in 2001 - but I didn't learn about it later. Content management systems for websites were also a thing, but mainly for corporations and definitely beyond my finances and competence.
+
+So my only inspirations were things that people had been using for centuries to describe the Real World: atlases; encyclopedias; research papers; magazine articles. Library indexes and catalogue systems.
+
+And stories, of course. Though to my mind back then stories were a different category of thing. The Lord of the Rings trilogy came with infodump appendices - which was a very interesting model to me, but appendices need a story to append to and I was not, at that time, ready to write down and share my stories with other people.
+
+This wasn't the end state of the website. I've never been a "fire and forget" type of developer. Which is just as well because website technology was advancing rapidly. Over the course of the next couple of years I discovered a strange and scary new place of imagination called "the back end". 
+
+I hired a virtual guide called PHP and discovered that databases - and thus content management systems were very much in my price range - that is, free - if I was willing to pay the real price: spare-time studying of new coding languages and database quirks.
+
+The website iterated. New sections were added - I maintained the conceit of fake academic references, but having access to PHP templates meant I no longer had to write entire web pages by hand. And the database allowed me to present my map fragments with additional details - land areas, population numbers, languages spoken.
+
+I was building an online encyclopedia of my world, and I was doing it in a way that I believed would make it an entertaining destination for the few hundred people across the globe who might find my imagination an interesting place to visit.
+
+And I was also discovering different ways to present knowledge and lore of my continent. Sly ways; invidious, even. Translations of my constructed languages. For the handful of super-fans who knew what a "constructed language" was, and were willing to pay the cost of entry: their time!
+
+And this learning didn't go to waste. For a long time I was a civil servant, working my way through the bowels of Whitehall. In 2000 I landed a posting with the Housing Directorate, where my main job was to maintain, and improve, the Directorate's ramshackle website. I redesigned, improved and relaunched it - in the process learning about the central importance of the end user, and the core necessities of easy website navigation.
+
+When I moved to the Neighbourhood Renewal Unit, the Unit's web development and maintenance work had already been contracted out. I still remember my shock, the day I learned how much that three-men-and-a-dog outfit were being paid to do the work!
+
+Still, I was climbing greasy poles and the like. My last posting was with a high profile independent inquiry: I built that inquiry's website in my free time over a couple of weekends, out of anger with the way various Government big-boots officials were trying to control the narrative around the Inquiry's work. 
+
+That was a good revenge, watching them lose their leverage over our message: rage coding does have its place in the scheme of things.
+
+But it was also that posting, that work, that broke my career. The inquiry, being "independent", gave me my first close-yet-external view of how governments really work, the stupidities inherent in a system of people pretending to be a world-class "ship of state". 
+
+And the more time I spent civil servanting in more senior positions, the less time I had for my true passion. I neglected my imagination; my imaginary friends, their stories, began to tatter and fade.
+
+When the Inquiry ended, so did my service. It was time for me to do some real work! I finally started studying for a degree.
+
+See, whenever life offers me a choice, I usually choose the harder path. When I finished school, I failed my final exams. My time at college was spent learning to be a lab technician, because no university was willing to give me a second chance. I joined the army to escape the tyrrany of a factory lab's timetable; I survived seven weeks as a soldier before running away to live in a squat in London. My first job in the civil service was stacking papers in folders.
+
+I studied with the Open University - a twin-track endeavour where I could formalize my self-taught coding knowledge alongside my self-taught creative writing expertise. It took four years, but decades after most of my school friends gained their degrees, I got my own set of embossed certificates.
+
+And in my spare time, I returned to my maps, my deadly ecosystems. I recovered some of my stories and began tackling the final missing piece of my imagination's great work.
+
+I finally wrote a novel, telling one of the many stories that had spent so many years marinading in my daydreams. I put my new, certified drafting and redrafting skills to good use.
+
+I also discovered the intricacies of trying to get a novel published. Because the fantasy of seeing a book with my name on its cover still pulled at my heart.
+
+And when that fell through, I reminded myself of everything I needed to know about self-publishing. Because I had already self-published my poetry: there's no viable market for verse in our modern, social media saturated, world.
+
+I have so much to say about the writing of my first novel - the desire, the discipline, te disappointment. I'll leave that expose for a future video.
+
+As for this video, I think it's time to bring it to a close. There may even be a small epiphany at the end - I haven't decided yet.
+
+It's enough for me to say that I finally landed a professional tech job in 2014 - is it really a dozen years ago? I started as a junior web developer because, it turns out, writing code is just one part of the work of being a professional software engineer. The learning has been steep, and the industry continues to evolve at a dizzying rate.
+
+So yes, there's days when things don't go right and I find myself screaming at a flat machine that didn't exist thirty years ago which refuses to run code concepts that were barely potty trained last year.
+
+But it doesn't go to waste. The knowledge I gain from my day job still feeds into the work I do to bring my imaginative world - and the continent of my heart - to the attention of the few score audience who will perhaps find it, and enjoy it.
+
+And now, in 2026, there's a new thing to learn. See, the biggest technical hurdle that I've never been able to solve, across all iterations of my websites, is the simplest one of all: how to navigate my world; how to explore it in the most satisfying way.
+
+Hello, Artificial Intelligence. Are you ready for an adventure?
+
+[https://web.archive.org/web/20060206061044/http://kalieda.org/index.html]
+
