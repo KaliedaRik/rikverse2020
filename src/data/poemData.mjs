@@ -2457,6 +2457,14 @@ const poems = [
     complete: true
   },
   {
+    id: "performing-for-art",
+    title: "Performing for art",
+    description: "I was thinking of writing an erasure poem",
+    publishdate: "2026-12-01",
+    tags: ["2026", "Culture", "Eulogy", "Family"],
+    complete: true
+  },
+  {
     id: "perhaps",
     title: "Perhaps",
     description: "The desk sits square on the side of the room",
