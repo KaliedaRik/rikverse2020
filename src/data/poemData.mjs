@@ -2474,6 +2474,14 @@ const poems = [
     complete: true
   },
   {
+    id: "place-no-place",
+    title: "Place no Place",
+    description: "He set his nest in this city of dramas",
+    publishdate: "2026-12-01",
+    tags: ["2026", "Performance", "Rural", "Urban"],
+    complete: true
+  },
+  {
     id: "planning-the-discussion-i-probably",
     title: "Planning the discussion I probably won't have with my therapist",
     description: "Fifty days between my brother's birthday",
