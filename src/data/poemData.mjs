@@ -3954,6 +3954,14 @@ const poems = [
     complete: true
   },
   {
+    id: "to-alan",
+    title: "To Alan",
+    description: "The cottage is tiny - 'bijou', some would say",
+    publishdate: "2027-01-01",
+    tags: ["2026", "Eulogy", "Family"],
+    complete: true
+  },
+  {
     id: "to-his-love-the-poet-asks",
     title: "To his love the poet asks: write to me",
     description: "My bowel-nested love, my death in life",
