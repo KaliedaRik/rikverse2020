@@ -120,6 +120,14 @@ const poems = [
     complete: true
   },
   {
+    id: "a-morning-walk-with-my-dog-bess",
+    title: "A morning walk with my dog, Bess",
+    description: "I dream of that gentle everwind, strokes",
+    publishdate: "2027-01-01",
+    tags: ["2026", "Eulogy", "Outsider", "Rural"],
+    complete: true
+  },
+  {
     id: "a-night-of-sleepless-love",
     title: "A night of sleepless love",
     description: "That night and us aloft with the full moon",
@@ -3636,6 +3644,14 @@ const poems = [
     publishdate: "2025-06-01",
     statusText: "Included in the collection 'End Time'",
     tags: ["Outsider"],
+    complete: true
+  },
+  {
+    id: "the-new-lodger",
+    title: "The new lodger",
+    description: "A rat scrapes in the heat",
+    publishdate: "2026-12-01",
+    tags: ["2026", "Noir", "Urban"],
     complete: true
   },
   {
